@@ -14,7 +14,7 @@
 | Suitable for | [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor) · [IPEM PiHat](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) · [ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN) · [ESPRanger](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V) · [ICAN S3](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking) |
 | Size | CR2032 cell format; holder dimensions not recorded |
 | Listed weight | 1 g |
-| Commodity / HS code | 8536901000 |
+| Commodity / HS code | 853690 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/battery-cr2032-holder-with-switch-rtc) |
 | Listing status | Shop listing available |
