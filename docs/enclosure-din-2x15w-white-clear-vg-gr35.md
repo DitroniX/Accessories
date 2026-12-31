@@ -14,7 +14,7 @@
 | Suitable for | [ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) |
 | Size | 90 × 84 × 57 mm |
 | Listed weight | 90 g |
-| Commodity / HS code | 3923109090 |
+| Commodity / HS code | 392690 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/enclosure-din-2x15w-white-clear-vg-gr35) |
 | Listing status | Shop listing available |
