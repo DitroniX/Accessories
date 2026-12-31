@@ -14,7 +14,7 @@
 | Suitable for | [ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) · [ESPKite](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay) |
 | Size | 100 mm cable; 1.0 mm connector pitch |
 | Listed weight | 1 g |
-| Commodity / HS code | 8544499100 |
+| Commodity / HS code | 854442 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/loom-jst-sh-1mm-12-way-to-12-way) |
 | Listing status | Shop listing available |
