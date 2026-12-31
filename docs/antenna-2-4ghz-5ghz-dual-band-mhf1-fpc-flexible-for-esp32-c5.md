@@ -14,7 +14,7 @@
 | Suitable for | [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) |
 | Size | Confirm film dimensions; cable approximately 130 mm |
 | Listed weight | 1 g |
-| Commodity / HS code | 8529109500 |
+| Commodity / HS code | 851771 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5) |
 | Listing status | Shop listing available |
