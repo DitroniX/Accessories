@@ -14,7 +14,7 @@
 | Suitable for | [CWX](https://github.com/DitroniX/CWX-Compact-Weather-Station) · [AQIX](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station) · [AQIL](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station) |
 | Size | 85 × 58 × 33 mm outer; 77 × 52 × 30 mm inner |
 | Listed weight | 65 g |
-| Commodity / HS code | 3923109090 |
+| Commodity / HS code | 392690 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/enclosure-abs-ip65-waterproof-case-cover-box-clear-top) |
 | Listing status | Shop listing available |
