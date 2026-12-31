@@ -208,7 +208,7 @@
         "value": 3,
         "unit": "GRAMS"
       },
-      "hs": "8529109500",
+      "hs": "852910",
       "origin": "GB",
       "plots": [],
       "image": "assets/products/antenna-gnss-gps-compact-patch-active.png"
@@ -237,7 +237,7 @@
         "value": 13,
         "unit": "GRAMS"
       },
-      "hs": "8529109500",
+      "hs": "852910",
       "origin": "GB",
       "plots": [],
       "image": "assets/products/antenna-gnss-gps-square-patch-active.png"
@@ -421,7 +421,7 @@
         "value": 1,
         "unit": "GRAMS"
       },
-      "hs": "8536901000",
+      "hs": "853690",
       "origin": "GB",
       "plots": [],
       "image": "assets/products/battery-cr2032-holder-with-switch-rtc.png"
@@ -488,7 +488,7 @@
         "value": 25,
         "unit": "GRAMS"
       },
-      "hs": "8534009000",
+      "hs": "853710",
       "origin": "GB",
       "plots": [],
       "image": "assets/products/display-user-panel-gr35-din-espknack-ipem-nb-iot.png"
@@ -793,7 +793,7 @@
         "value": 25,
         "unit": "GRAMS"
       },
-      "hs": "8534009000",
+      "hs": "853710",
       "origin": "GB",
       "plots": [],
       "image": "assets/products/display-user-panel-gr34-din-ipem-plus-ipem-six.png"
