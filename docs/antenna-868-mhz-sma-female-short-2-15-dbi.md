@@ -14,7 +14,7 @@
 | Suitable for | [ESPRanger](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V) · [ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN) · [ESPKite](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) |
 | Size | Antenna approximately 50 mm |
 | Listed weight | 6 g |
-| Commodity / HS code | 8529109500 |
+| Commodity / HS code | 851771 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/antenna-868-mhz-sma-female-short-2-15-dbi) |
 | Listing status | Shop listing available |
