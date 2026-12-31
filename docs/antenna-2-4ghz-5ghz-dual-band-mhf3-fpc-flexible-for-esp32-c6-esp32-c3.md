@@ -14,7 +14,7 @@
 | Suitable for | [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor) · [ESPRanger](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V) · [ESPuno Pi Zero](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V) · [ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN) |
 | Size | Confirm film dimensions; cable approximately 130 mm |
 | Listed weight | 1 g |
-| Commodity / HS code | 8529109500 |
+| Commodity / HS code | 851771 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/antenna-2-4ghz-5ghz-dual-band-mhf3-fpc-flexible-for-esp32-c6-esp32-c3) |
 | Listing status | Shop listing available |
