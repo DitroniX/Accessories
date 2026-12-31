@@ -14,7 +14,7 @@
 | Suitable for | [ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) |
 | Size | Panel dimensions require matching-revision drawing |
 | Listed weight | 25 g |
-| Commodity / HS code | 8534009000 |
+| Commodity / HS code | 853710 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/display-user-panel-gr35-din-espknack-ipem-nb-iot) |
 | Listing status | Shop listing available |
