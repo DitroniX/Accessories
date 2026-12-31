@@ -14,7 +14,7 @@
 | Suitable for | [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor) · [ESPRanger](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V) · [ESPuno Pi Zero](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V) · [ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN) |
 | Size | Approximately 100 mm; coax 0.81 mm diameter |
 | Listed weight | 1 g |
-| Commodity / HS code | 8529109500 |
+| Commodity / HS code | 854420 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/antenna-pigtail-coax-cable-ipex-mhf3-to-sma-f) |
 | Listing status | Shop listing available |
