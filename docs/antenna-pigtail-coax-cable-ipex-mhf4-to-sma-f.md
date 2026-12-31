@@ -14,7 +14,7 @@
 | Suitable for | Matching interface; see compatibility section |
 | Size | Approximately 200 mm; coax 0.81 mm diameter |
 | Listed weight | 1 g |
-| Commodity / HS code | 8529109500 |
+| Commodity / HS code | 854420 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/antenna-pigtail-coax-cable-ipex-mhf4-to-sma-f) |
 | Listing status | Shop listing available |
