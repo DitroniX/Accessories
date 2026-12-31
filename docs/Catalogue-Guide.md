@@ -26,6 +26,6 @@
 
 The repository stores the same Markdown pages under `docs/`, the selected artwork under `assets/`, and the accessory page template under `templates/`. The GitHub wiki is a second rendering of those prepared pages, with its own sidebar and footer. Retain the source graphics and editorial review notes before updating either copy.
 
-See the private handover for unresolved source details. Keep the repository private until product details and compatibility have been reviewed. No public board guide has been changed to advertise a private catalogue.
+Review any unresolved product details before ordering or installation. Board repositories and wikis are linked for their current setup guidance.
 
 DitroniX.net

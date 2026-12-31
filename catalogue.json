@@ -838,7 +838,8 @@
       "size": "Confirm film dimensions; cable approximately 130 mm",
       "boards": [
         "IPEM Plus",
-        "IPEM SIX"
+        "IPEM SIX",
+        "IPEM S3-AI"
       ],
       "desc": "An adhesive flexible dual-band antenna for internal mounting with a compatible MHF1 radio connector.",
       "spec": [

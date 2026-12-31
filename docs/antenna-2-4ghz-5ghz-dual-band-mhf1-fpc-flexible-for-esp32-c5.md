@@ -11,7 +11,7 @@
 | Name | Antenna 2.4GHz 5GHz Dual Band MHF1 FPC Flexible for ESP32-C5 |
 | SKU / product code | ANT-2.4GHz-5GHz-MHF1-FPC030B |
 | Category | [Antennas](Category-Antennas.md) |
-| Suitable for | [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) |
+| Suitable for | [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) |
 | Size | Confirm film dimensions; cable approximately 130 mm |
 | Listed weight | 1 g |
 | Commodity / HS code | 8529109500 |
@@ -44,7 +44,7 @@ VSWR/return-loss traces describe antenna matching in the recorded fixture. They 
 
 ## Compatibility and connections
 
-[IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor)
+[IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor)
 
 [Board and accessory compatibility matrix](Board-Accessory-Compatibility.md). Suitability depends on the fitted radio variant, frequency band, exact RF connector and antenna port. GNSS active antennas additionally require the correct bias supply. MHF1, MHF3, MHF4, SMA and RP-SMA are not interchangeable.
 
@@ -56,6 +56,7 @@ VSWR/return-loss traces describe antenna matching in the recorded fixture. They 
 |---|---|---|
 | IPEM Plus | [GitHub](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) | [Wiki](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki) |
 | IPEM SIX | [GitHub](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) | [Wiki](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki) |
+| IPEM S3-AI | [GitHub](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) | [Wiki](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki) |
 
 ---
 

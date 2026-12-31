@@ -30,6 +30,6 @@ Find the useful parts around your board: antennas, enclosures, transformers, cab
 
 ## Catalogue status
 
-The catalogue is being prepared in the private Accessories repository. Current shop items, draft products and source-folder references are labelled separately. A listed board is a starting point for selection; check the exact revision, connector and electrical requirements.
+The catalogue brings shop accessories, source-folder references and recorded performance evidence together. Live shop listings and any reference-only items are labelled separately. A listed board is a starting point for selection; check the exact revision, connector and electrical requirements.
 
 DitroniX.net
