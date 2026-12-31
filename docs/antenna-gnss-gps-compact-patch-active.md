@@ -14,7 +14,7 @@
 | Suitable for | [ESPRanger](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) |
 | Size | 16 × 6 × 6 mm |
 | Listed weight | 3 g |
-| Commodity / HS code | 8529109500 |
+| Commodity / HS code | 852910 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/antenna-gnss-gps-compact-patch-active) |
 | Listing status | Shop listing available |
