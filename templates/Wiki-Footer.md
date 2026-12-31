@@ -1,4 +1,4 @@
-[Project README](https://github.com/DitroniX/Accessories#readme)
+[Project GitHub README](https://github.com/DitroniX/Accessories#readme)
 
 ## Further information
 
