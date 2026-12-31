@@ -45,9 +45,25 @@ These are complete sensing-path snapshots, not certified transformer-only THD or
 
 ## Compatibility and connections
 
+The **4 V, 8 V and 12 V AC taps** work with IPEM and EPEM boards. Use the gain and calibration appropriate to the selected tap. Numeric examples below are only the recorded runs.
+
 [IPEM](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor) · [IPEM PiHat](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) · [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor)
 
 [Board and accessory compatibility matrix](Board-Accessory-Compatibility.md). Check the board's permitted sensing RMS/peak input, actual off-load output and calibration. Use the appropriate isolated source for each separately measured phase and the correct mains-primary rating. Mains connections require isolation, protection and competent installation.
+
+## Gain settings quick reference
+
+These are recorded IPEM S3-AI / ATM90E36A examples. Calibrate your own transformer, board and channels against a reference meter. PGA is the analogue gain multiplier. The final column is Ugain A divided by the 52800 reset value; it is not the transformer voltage ratio or a universal software voltage multiplier. Do not copy the values unchanged to other IPEM or EPEM hardware.
+
+| Secondary tap | PGA multiplier | Ugain A / B / C | A / default 52800 |
+|---|---|---|---:|
+| 4 V | 2x | 59507 / 59943 / 59916 | 1.1270 |
+| 4 V | 4x | 29999 / 30237 / 30224 | 0.5682 |
+| 8 V | Not recorded | Compatible tap; calibrate your own setup | Not recorded |
+| 12 V (CAL baseline) | 1x | 39638 / 39909 / 39898 | 0.7507 |
+| 12 V (switched setup) | 1x | 39405 / 39676 / 39662 | 0.7463 |
+
+[Gain settings and calibration in the transformer analysis](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis#gain-settings-and-calibration).
 
 ## Related guides
 
