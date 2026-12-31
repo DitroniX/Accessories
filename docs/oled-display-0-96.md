@@ -14,7 +14,7 @@
 | Suitable for | [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) · [ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN) · [ICAN S3](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking) |
 | Size | 0.96-inch display; 128 × 64 pixels |
 | Listed weight | 1 g |
-| Commodity / HS code | 8534009000 |
+| Commodity / HS code | 852492 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/oled-display-0-96) |
 | Listing status | Shop listing available |
