@@ -14,7 +14,7 @@
 | Suitable for | [WREN](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation) |
 | Size | Approximately 1.4 m cable |
 | Listed weight | 108 g |
-| Commodity / HS code | 8544499100 |
+| Commodity / HS code | 854442 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/wren-cable-din-5-pin-power-recliner-chair-six-wires) |
 | Listing status | Shop listing available |
