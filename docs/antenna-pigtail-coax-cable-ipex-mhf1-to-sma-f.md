@@ -14,7 +14,7 @@
 | Suitable for | [ESPRanger](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) |
 | Size | Approximately 100 mm; coax 0.81 mm diameter |
 | Listed weight | 1 g |
-| Commodity / HS code | 8529109500 |
+| Commodity / HS code | 854420 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/antenna-pigtail-coax-cable-ipex-mhf1-to-sma-f) |
 | Listing status | Shop listing available |
