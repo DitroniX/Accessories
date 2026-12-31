@@ -14,7 +14,7 @@
 | Suitable for | [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) |
 | Size | Panel dimensions require matching-revision drawing |
 | Listed weight | 25 g |
-| Commodity / HS code | 8534009000 |
+| Commodity / HS code | 853710 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/display-user-panel-gr34-din-ipem-plus-ipem-six) |
 | Listing status | Shop listing available |
