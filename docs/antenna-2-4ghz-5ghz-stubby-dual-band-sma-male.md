@@ -2,7 +2,7 @@
 
 [Catalogue home](Home.md) · [All accessories](Accessory-Index.md) · [Antennas](Category-Antennas.md) · [Board compatibility](Board-Accessory-Compatibility.md)
 
-[View in shop](https://ditronix.net/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy)
+[View in shop](https://ditronix.net/products/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male)
 
 ## Product details
 
@@ -16,7 +16,7 @@
 | Listed weight | 7 g |
 | Commodity / HS code | 851771 |
 | Country of origin | United Kingdom |
-| Shop | [View in shop](https://ditronix.net/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy) |
+| Shop | [View in shop](https://ditronix.net/products/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male) |
 | Listing status | Shop listing available |
 
 ## Overview
@@ -32,11 +32,11 @@ A compact SMA male dual-band antenna for a matching external Wi-Fi antenna feed 
 
 ## Product image
 
-![Antenna 2.4GHz 5GHz Stubby Dual Band SMA Male](../assets/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy.png)
+![Antenna 2.4GHz 5GHz Stubby Dual Band SMA Male](../assets/products/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male.png)
 
 ## Performance
 
-![Recorded analyser VSWR sweep for the 2.4/5 GHz SMA antenna. Marker M1: 2.442 GHz, VSWR 2.21; M3: 4.955 GHz, 2.19; M4: 5.5 GHz, 2.11. Matching measurement only, not a radiated-gain test.](../assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy-1.png)
+![Recorded analyser VSWR sweep for the 2.4/5 GHz SMA antenna. Marker M1: 2.442 GHz, VSWR 2.21; M3: 4.955 GHz, 2.19; M4: 5.5 GHz, 2.11. Matching measurement only, not a radiated-gain test.](../assets/performance/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male-1.png)
 
 Recorded analyser VSWR sweep for the 2.4/5 GHz SMA antenna. Marker M1: 2.442 GHz, VSWR 2.21; M3: 4.955 GHz, 2.19; M4: 5.5 GHz, 2.11. Matching measurement only, not a radiated-gain test.
 

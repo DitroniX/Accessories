@@ -1033,10 +1033,10 @@
       "id": "10338737979720",
       "name": "Antenna 2.4GHz 5GHz Stubby Dual Band SMA Male",
       "sku": "ANT-2.4GHz-5GHz-SMA-Stubby",
-      "page": "antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy",
+      "page": "antenna-2-4ghz-5ghz-stubby-dual-band-sma-male",
       "category": "Antennas",
       "status": "ACTIVE",
-      "shop": "https://ditronix.net/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy",
+      "shop": "https://ditronix.net/products/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male",
       "weight": {
         "value": 7,
         "unit": "GRAMS"
@@ -1045,11 +1045,11 @@
       "origin": "GB",
       "plots": [
         {
-          "image": "assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy-1.png",
+          "image": "assets/performance/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male-1.png",
           "caption": "Recorded analyser VSWR sweep for the 2.4/5 GHz SMA antenna. Marker M1: 2.442 GHz, VSWR 2.21; M3: 4.955 GHz, 2.19; M4: 5.5 GHz, 2.11. Matching measurement only, not a radiated-gain test."
         }
       ],
-      "image": "assets/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy.png"
+      "image": "assets/products/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male.png"
     },
     {
       "size": "Approximately 50 mm antenna",

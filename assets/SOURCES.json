@@ -280,7 +280,7 @@
     "caption": "Loom JST SH 1mm 12 Way Open"
   },
   {
-    "path": "assets/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy.png",
+    "path": "assets/products/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male.png",
     "bytes": 385888,
     "sha256": "dad97b5f833b5931cca8945dd244c212e063b0fc250406b7f7c4160468ae0675",
     "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-5ghz-stubby-dual-band-sma-male-7404972.png?v=1791868877",
@@ -315,7 +315,7 @@
     "caption": "PMA TRA12UNI11 110 V transformer features. Catalogue output 12 V nominal; photographed label states 11.2 V. THD untested."
   },
   {
-    "path": "assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy-1.png",
+    "path": "assets/performance/antenna-2-4ghz-5ghz-stubby-dual-band-sma-male-1.png",
     "bytes": 33655,
     "sha256": "b5364115f8c2fa4c0084407e9f2d24b00c7494974c2ce07e289163efa2b1981d",
     "source": "Measurement0410.png",
