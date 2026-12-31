@@ -14,7 +14,7 @@
 | Suitable for | General STEM projects |
 | Size | Overall dimensions not recorded |
 | Listed weight | 6 g |
-| Commodity / HS code | 8534009000 |
+| Commodity / HS code | 901780 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/stem-engineers-ruler) |
 | Listing status | Shop listing available |
