@@ -14,7 +14,7 @@
 | Suitable for | [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) |
 | Size | 90 × 71 × 57 mm |
 | Listed weight | 90 g |
-| Commodity / HS code | 3923109090 |
+| Commodity / HS code | 392690 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/enclosure-din-2x12w-white-clear-vg-gr34) |
 | Listing status | Shop listing available |
