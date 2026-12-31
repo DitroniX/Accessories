@@ -2,7 +2,7 @@
 
 [Catalogue home](Home.md) · [All accessories](Accessory-Index.md) · [Transformers](Category-Transformers.md) · [Board compatibility](Board-Accessory-Compatibility.md)
 
-[Draft in Shopify (merchant access)](https://admin.shopify.com/store/bbd4j1-jk/products/11020500730184)
+[View in shop](https://ditronix.net/products/mains-transformer-ac-110v-12v-3va-tra12uni11)
 
 ## Product details
 
@@ -16,12 +16,12 @@
 | Listed weight | 200 g |
 | Commodity / HS code | 8504901300 |
 | Country of origin | Italy |
-| Shop | [Draft in Shopify (merchant access)](https://admin.shopify.com/store/bbd4j1-jk/products/11020500730184) |
-| Listing status | Draft product — not yet published |
+| Shop | [View in shop](https://ditronix.net/products/mains-transformer-ac-110v-12v-3va-tra12uni11) |
+| Listing status | Shop listing available |
 
 ## Overview
 
-The 110 V primary reference model in the PMA transformer family. This version remains a draft listing and has not been bench-tested in the comparison series.
+The 110 V primary model in the PMA transformer family. This version is available through the shop but has not been bench-tested in the comparison series.
 
 ## Specifications
 

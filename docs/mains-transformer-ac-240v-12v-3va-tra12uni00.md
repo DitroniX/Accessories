@@ -2,7 +2,7 @@
 
 [Catalogue home](Home.md) · [All accessories](Accessory-Index.md) · [Transformers](Category-Transformers.md) · [Board compatibility](Board-Accessory-Compatibility.md)
 
-[Draft in Shopify (merchant access)](https://admin.shopify.com/store/bbd4j1-jk/products/11020464619848)
+[View in shop](https://ditronix.net/products/mains-transformer-ac-240v-12v-3va-tra12uni00)
 
 ## Product details
 
@@ -16,8 +16,8 @@
 | Listed weight | 200 g |
 | Commodity / HS code | 8504901300 |
 | Country of origin | Italy |
-| Shop | [Draft in Shopify (merchant access)](https://admin.shopify.com/store/bbd4j1-jk/products/11020464619848) |
-| Listing status | Draft product — not yet published |
+| Shop | [View in shop](https://ditronix.net/products/mains-transformer-ac-240v-12v-3va-tra12uni00) |
+| Listing status | Shop listing available |
 
 ## Overview
 

@@ -1137,8 +1137,8 @@
       "sku": "Mains-Transformer-TRA12UNI00",
       "page": "mains-transformer-ac-240v-12v-3va-tra12uni00",
       "category": "Transformers",
-      "status": "DRAFT",
-      "shop": "",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/mains-transformer-ac-240v-12v-3va-tra12uni00",
       "weight": {
         "value": 200,
         "unit": "GRAMS"
@@ -1164,7 +1164,7 @@
         "IPEM NB-IoT",
         "EPEM"
       ],
-      "desc": "The 110 V primary reference model in the PMA transformer family. This version remains a draft listing and has not been bench-tested in the comparison series.",
+      "desc": "The 110 V primary model in the PMA transformer family. This version is available through the shop but has not been bench-tested in the comparison series.",
       "spec": [
         "110 V AC primary; 3 VA; 50/60 Hz listed family",
         "Catalogue secondary 12 V nominal; photographed label states 11.2 V",
@@ -1177,8 +1177,8 @@
       "sku": "Mains-Transformer-TRA12UNI11",
       "page": "mains-transformer-ac-110v-12v-3va-tra12uni11",
       "category": "Transformers",
-      "status": "DRAFT",
-      "shop": "",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/mains-transformer-ac-110v-12v-3va-tra12uni11",
       "weight": {
         "value": 200,
         "unit": "GRAMS"
