@@ -49,6 +49,16 @@ These are complete sensing-path snapshots, not certified transformer-only THD or
 
 [Board and accessory compatibility matrix](Board-Accessory-Compatibility.md). Check the board's permitted sensing RMS/peak input, actual off-load output and calibration. Use the appropriate isolated source for each separately measured phase and the correct mains-primary rating. Mains connections require isolation, protection and competent installation.
 
+## Gain settings quick reference
+
+These are recorded IPEM S3-AI / ATM90E36A examples. Calibrate your own transformer, board and channels against a reference meter. PGA is the analogue gain multiplier. The final column is Ugain A divided by the 52800 reset value; it is not the transformer voltage ratio or a universal software voltage multiplier. Do not copy the values unchanged to other IPEM or EPEM hardware.
+
+| Secondary tap | PGA multiplier | Ugain A / B / C | A / default 52800 |
+|---|---|---|---:|
+| 12 V nominal | 1x | 53645 / 53988 / 53952 | 1.0160 |
+
+[Gain settings and calibration in the transformer analysis](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis#gain-settings-and-calibration).
+
 ## Related guides
 
 - [Transformer analysis and measured THD](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis)
