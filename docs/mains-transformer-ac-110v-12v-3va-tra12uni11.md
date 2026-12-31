@@ -45,6 +45,16 @@ No waveform or THD result is assigned to this untested 110 V model. The 240 V mo
 
 [Board and accessory compatibility matrix](Board-Accessory-Compatibility.md). Check the board's permitted sensing RMS/peak input, actual off-load output and calibration. Use the appropriate isolated source for each separately measured phase and the correct mains-primary rating. Mains connections require isolation, protection and competent installation.
 
+## Gain settings quick reference
+
+These are recorded IPEM S3-AI / ATM90E36A examples. Calibrate your own transformer, board and channels against a reference meter. PGA is the analogue gain multiplier. The final column is Ugain A divided by the 52800 reset value; it is not the transformer voltage ratio or a universal software voltage multiplier. Do not copy the values unchanged to other IPEM or EPEM hardware.
+
+| Secondary tap | PGA multiplier | Ugain A / B / C | A / default 52800 |
+|---|---|---|---:|
+| 12 V catalogue / 11.2 V label | Not recorded | 110 V primary model; no measured gain example | Not recorded |
+
+[Gain settings and calibration in the transformer analysis](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis#gain-settings-and-calibration).
+
 ## Related guides
 
 - [Transformer analysis and measured THD](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis)
