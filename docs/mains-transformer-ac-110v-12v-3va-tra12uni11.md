@@ -9,6 +9,8 @@
 | Field | Details |
 |---|---|
 | Name | Mains Transformer AC 110V/12V 3VA TRA12UNI11 |
+| Manufacturer | CAREL |
+| Calculated nominal secondary current | 250 mA (3 VA / 12 V AC) |
 | SKU / product code | Mains-Transformer-TRA12UNI11 |
 | Category | [Transformers](Category-Transformers.md) |
 | Suitable for | [IPEM](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor) · [IPEM PiHat](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) · [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor) |
@@ -24,6 +26,9 @@
 The 110 V primary model in the PMA transformer family. This version is available through the shop but has not been bench-tested in the comparison series.
 
 ## Specifications
+
+- Manufacturer: CAREL
+- Calculated nominal secondary current: 3 VA / 12 V AC = 0.25 A (250 mA). Use the nominal secondary rating, not the measured off-load voltage.
 
 - 110 V AC primary; 3 VA; 50/60 Hz listed family
 - Catalogue secondary 12 V nominal; photographed label states 11.2 V
@@ -77,3 +82,4 @@ These are recorded IPEM S3-AI / ATM90E36A examples. Calibrate your own transform
 Product details reviewed 31 December 2026. Listed weight and customs fields reproduce the shop record; [source and measurement notes](Catalogue-Guide.md).
 
 DitroniX.net
+
