@@ -14,7 +14,7 @@
 | Suitable for | [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) |
 | Size | Antenna approximately 110 mm; pigtail 210 mm |
 | Listed weight | 14 g |
-| Commodity / HS code | 8529109500 |
+| Commodity / HS code | 851771 |
 | Country of origin | United Kingdom |
 | Shop | [View in shop](https://ditronix.net/products/antenna-2-4ghz-mhf1) |
 | Listing status | Shop listing available |
