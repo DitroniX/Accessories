@@ -29,7 +29,7 @@ A FuseBox ABTR DIN transformer with selectable low-voltage AC taps for a compati
 - Nominal 8 V / 1 A, 12 V / 0.67 A and 24 V / 0.33 A taps
 - 35.5 × 86 × 68 mm; cable capacity up to 4 mm² listed
 - Recorded 8 V and 12 V taps: 5.16% and 5.38% estimated sensing-path THD
-- The tested 24 V tap is excluded from the IPEM S3-AI sensing-input connection
+- Use the tested 8 V or 12 V AC taps with IPEM and EPEM boards; the 24 V tap is unsuitable for all of these boards
 
 ## Product image
 
@@ -45,9 +45,25 @@ These are complete sensing-path snapshots, not certified transformer-only THD or
 
 ## Compatibility and connections
 
+### Do not use the 24 V tap
+
+Use the **8 V AC or 12 V AC tap** with all IPEM and EPEM boards. **Do not connect the 24 V AC tap**: it can damage the board. Damage caused by using the 24 V tap is not covered by warranty.
+
 [IPEM](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor) · [IPEM PiHat](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor) · [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) · [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) · [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) · [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) · [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor)
 
 [Board and accessory compatibility matrix](Board-Accessory-Compatibility.md). Check the board's permitted sensing RMS/peak input, actual off-load output and calibration. Use the appropriate isolated source for each separately measured phase and the correct mains-primary rating. Mains connections require isolation, protection and competent installation.
+
+## Gain settings quick reference
+
+These are recorded IPEM S3-AI / ATM90E36A examples. Calibrate your own transformer, board and channels against a reference meter. PGA is the analogue gain multiplier. The final column is Ugain A divided by the 52800 reset value; it is not the transformer voltage ratio or a universal software voltage multiplier. Do not copy the values unchanged to other IPEM or EPEM hardware.
+
+| Secondary tap | PGA multiplier | Ugain A / B / C | A / default 52800 |
+|---|---|---|---:|
+| 8 V | 1x | 63558 / 63957 / 63910 | 1.2038 |
+| 12 V | 1x | 45015 / 45317 / 45310 | 0.8526 |
+| 24 V | DO NOT USE | Unsuitable for all IPEM / EPEM boards | Not applicable |
+
+[Gain settings and calibration in the transformer analysis](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis#gain-settings-and-calibration).
 
 ## Related guides
 
