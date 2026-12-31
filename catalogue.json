@@ -1,0 +1,1239 @@
+{
+  "reviewed": "31 December 2026",
+  "products": [
+    {
+      "size": "Antenna approximately 110 mm; pigtail 210 mm",
+      "boards": [
+        "IPEM S3-AI",
+        "IPEM Plus",
+        "IPEM SIX"
+      ],
+      "desc": "A hinged 2.4 GHz antenna supplied with an MHF1-to-SMA bulkhead pigtail for placing the antenna outside an enclosure.",
+      "spec": [
+        "2.4 GHz Wi-Fi, Bluetooth and compatible 2.4 GHz radios",
+        "SMA male antenna; MHF1-to-SMA female pigtail",
+        "Approximately 110 mm antenna and 210 mm cable",
+        "Hinged antenna for orientation adjustment"
+      ],
+      "id": "10112980582728",
+      "name": "Antenna 2.4GHz MHF1",
+      "sku": "ANT-2.4GHz-MHF1",
+      "page": "antenna-2-4ghz-mhf1",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-2-4ghz-mhf1",
+      "weight": {
+        "value": 14,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-2-4ghz-mhf1-1.png",
+          "caption": "2.4 GHz Foldable Antenna – SWR Plot"
+        },
+        {
+          "image": "assets/performance/antenna-2-4ghz-mhf1-2.png",
+          "caption": "2.4 GHz Foldable Antenna – SWR Plot Wide"
+        }
+      ],
+      "image": "assets/products/antenna-2-4ghz-mhf1.png"
+    },
+    {
+      "size": "Antenna approximately 110 mm; pigtail 170 mm",
+      "boards": [
+        "EPEM",
+        "ESPRanger",
+        "ESPuno Pi Zero",
+        "ESPKnack"
+      ],
+      "desc": "A hinged 2.4 GHz antenna with an MHF3 pigtail for an external antenna connection on matching radio-module variants.",
+      "spec": [
+        "2.4 GHz operation",
+        "SMA male antenna; MHF3-to-SMA female pigtail",
+        "Approximately 110 mm antenna and 170 mm cable",
+        "Select the external-antenna module variant and matching connector"
+      ],
+      "id": "10112980615496",
+      "name": "Antenna 2.4GHz MHF3",
+      "sku": "ANT-2.4GHz-MHF3",
+      "page": "antenna-2-4ghz-mhf3",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-2-4ghz-mhf3",
+      "weight": {
+        "value": 14,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-2-4ghz-mhf3-1.png",
+          "caption": "2.4 GHz Foldable Antenna – SWR Plot"
+        },
+        {
+          "image": "assets/performance/antenna-2-4ghz-mhf3-2.png",
+          "caption": "2.4 GHz Foldable Antenna – SWR Plot Wide"
+        }
+      ],
+      "image": "assets/products/antenna-2-4ghz-mhf3.png"
+    },
+    {
+      "size": "Antenna approximately 110 mm; pigtail 170 mm",
+      "boards": [],
+      "desc": "A hinged 2.4 GHz antenna and MHF4 pigtail for radio modules that use the smaller MHF4 connector.",
+      "spec": [
+        "2.4 GHz operation",
+        "SMA male antenna; MHF4-to-SMA female pigtail",
+        "Approximately 110 mm antenna and 170 mm cable",
+        "MHF4 must not be forced onto MHF1 or MHF3 sockets"
+      ],
+      "id": "10112980713800",
+      "name": "Antenna 2.4GHz MHF4",
+      "sku": "ANT-2.4GHz-MHF4",
+      "page": "antenna-2-4ghz-mhf4",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-2-4ghz-mhf4",
+      "weight": {
+        "value": 14,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-2-4ghz-mhf4-1.png",
+          "caption": "2.4 GHz Foldable Antenna – SWR Plot"
+        }
+      ],
+      "image": "assets/products/antenna-2-4ghz-mhf4.png"
+    },
+    {
+      "size": "0.96-inch display; 128 × 64 pixels",
+      "boards": [
+        "IPEM S3-AI",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM NB-IoT",
+        "ESPKnack",
+        "ICAN S3"
+      ],
+      "desc": "A small blue OLED module for displaying measurements or application status over a compatible I2C connection.",
+      "spec": [
+        "0.96-inch OLED; 128 × 64 resolution",
+        "I2C interface; 3.3 V listed supply",
+        "Four-pin header fitted",
+        "Two configurable I2C addresses; confirm address and driver in firmware"
+      ],
+      "id": "10112980812104",
+      "name": "OLED Display 0.96\"",
+      "sku": "OLED096-BLUE",
+      "page": "oled-display-0-96",
+      "category": "Displays and panels",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/oled-display-0-96",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8534009000",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/oled-display-0-96.png"
+    },
+    {
+      "size": "76 × 54 × 41 mm",
+      "boards": [
+        "IPEM",
+        "IPEM PiHat",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "EPEM"
+      ],
+      "desc": "A Greenbrook DAT01A tapped AC transformer used as a low-voltage mains reference in the recorded energy-monitoring comparisons.",
+      "spec": [
+        "220–250 V AC listed input",
+        "Nominal 4 / 8 / 12 V AC taps; select the tap for the board input range",
+        "76 × 54 × 41 mm listed dimensions",
+        "Off-load output can exceed the nominal tap marking",
+        "Recorded 12 V-tap baseline: 18.6 V secondary and 4.96% estimated sensing-path THD"
+      ],
+      "id": "10112980844872",
+      "name": "Mains Transformer AC 240V/8-12V DAT01A",
+      "sku": "Mains-Transformer-DAT01",
+      "page": "mains-transformer-ac-240v-8-12v-dat01a",
+      "category": "Transformers",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/mains-transformer-ac-240v-8-12v-dat01a",
+      "weight": {
+        "value": 380,
+        "unit": "GRAMS"
+      },
+      "hs": "8504901300",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/DAT01A_CAL_comparison.png",
+          "caption": "Recorded DAT01A waveform and harmonic comparisons; the calibrated 12 V-tap baseline has an estimated 4.96% sensing-path THD."
+        }
+      ],
+      "image": "assets/products/mains-transformer-ac-240v-8-12v-dat01a.png"
+    },
+    {
+      "size": "16 × 6 × 6 mm",
+      "boards": [
+        "ESPRanger",
+        "IPEM NB-IoT"
+      ],
+      "desc": "A compact active ceramic GNSS patch antenna for space-limited positioning applications, with power supplied through the coaxial feed.",
+      "spec": [
+        "Nominal centre frequency 1575 MHz; catalogue bandwidth ±30 MHz",
+        "MHF1 connector; screened low-noise preamplifier and filter",
+        "3–5 V bias supply through the coax; approximately 10 mA listed consumption",
+        "Requires a compatible GNSS antenna port, not a Wi-Fi or LoRa port"
+      ],
+      "id": "10112981172552",
+      "name": "Antenna GNSS GPS Compact Patch Active",
+      "sku": "ANT-GNSS-16x6x6",
+      "page": "antenna-gnss-gps-compact-patch-active",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-gnss-gps-compact-patch-active",
+      "weight": {
+        "value": 3,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/antenna-gnss-gps-compact-patch-active.png"
+    },
+    {
+      "size": "25 × 25 mm footprint; height not recorded",
+      "boards": [
+        "ESPRanger",
+        "IPEM NB-IoT"
+      ],
+      "desc": "An active ceramic GNSS patch antenna with a larger square footprint and a coax-fed preamplifier for compatible positioning receivers.",
+      "spec": [
+        "25 × 25 mm ceramic patch footprint",
+        "Nominal centre frequency 1575 MHz; catalogue bandwidth ±30 MHz",
+        "MHF1 connection; 3–5 V coax bias supply",
+        "Approximately 10 mA listed preamplifier consumption"
+      ],
+      "id": "10112981238088",
+      "name": "Antenna GNSS GPS Square Patch Active",
+      "sku": "ANT-GNSS-25x25",
+      "page": "antenna-gnss-gps-square-patch-active",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-gnss-gps-square-patch-active",
+      "weight": {
+        "value": 13,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/antenna-gnss-gps-square-patch-active.png"
+    },
+    {
+      "size": "Approximately 100 mm; coax 0.81 mm diameter",
+      "boards": [
+        "ESPRanger",
+        "IPEM S3-AI",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM NB-IoT"
+      ],
+      "desc": "An MHF1-to-SMA female coaxial pigtail for bringing a compatible board antenna connection to a panel or enclosure.",
+      "spec": [
+        "MHF1 board-end RF connector",
+        "SMA female bulkhead connector",
+        "Approximately 100 mm cable; 0.81 mm coax diameter",
+        "Mounting nut and washer included"
+      ],
+      "id": "10112981270856",
+      "name": "Antenna Pigtail Coax Cable IPEX MHF1 to SMA F",
+      "sku": "ANT-Pigtail-MHF1",
+      "page": "antenna-pigtail-coax-cable-ipex-mhf1-to-sma-f",
+      "category": "Cables and looms",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-pigtail-coax-cable-ipex-mhf1-to-sma-f",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/antenna-pigtail-coax-cable-ipex-mhf1-to-sma-f.png"
+    },
+    {
+      "size": "Approximately 100 mm; coax 0.81 mm diameter",
+      "boards": [
+        "EPEM",
+        "ESPRanger",
+        "ESPuno Pi Zero",
+        "ESPKnack"
+      ],
+      "desc": "An MHF3-to-SMA female pigtail for panel mounting an antenna on a matching external-antenna radio module.",
+      "spec": [
+        "MHF3 board-end connector",
+        "SMA female bulkhead connector",
+        "Approximately 100 mm cable; 0.81 mm coax diameter",
+        "Match the module connector; this is not the MHF1 GNSS/LoRa pigtail"
+      ],
+      "id": "10112981401928",
+      "name": "Antenna Pigtail Coax Cable IPEX MHF3 to SMA F",
+      "sku": "ANT-Pigtail-MHF3",
+      "page": "antenna-pigtail-coax-cable-ipex-mhf3-to-sma-f",
+      "category": "Cables and looms",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-pigtail-coax-cable-ipex-mhf3-to-sma-f",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/antenna-pigtail-coax-cable-ipex-mhf3-to-sma-f.png"
+    },
+    {
+      "size": "Approximately 200 mm; coax 0.81 mm diameter",
+      "boards": [],
+      "desc": "An MHF4-to-SMA female pigtail for radio modules that specifically require an MHF4 connector.",
+      "spec": [
+        "MHF4 board-end connector",
+        "SMA female bulkhead connector",
+        "Approximately 200 mm cable; 0.81 mm coax diameter",
+        "Mounting hardware included"
+      ],
+      "id": "10112981500232",
+      "name": "Antenna Pigtail Coax Cable IPEX MHF4 to SMA F",
+      "sku": "ANT-Pigtail-MHF4",
+      "page": "antenna-pigtail-coax-cable-ipex-mhf4-to-sma-f",
+      "category": "Cables and looms",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-pigtail-coax-cable-ipex-mhf4-to-sma-f",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/antenna-pigtail-coax-cable-ipex-mhf4-to-sma-f.png"
+    },
+    {
+      "size": "Clamp aperture and housing dimensions not recorded",
+      "boards": [
+        "IPEM",
+        "IPEM PiHat",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "EPEM"
+      ],
+      "desc": "A split-core current transformer for measuring AC current without disconnecting the conductor, on a compatible current-input circuit.",
+      "spec": [
+        "100 A primary rating; 50 mA secondary output",
+        "Nominal current ratio 2000:1",
+        "Split-core clamp construction",
+        "Requires the correct burden/input circuit and calibration",
+        "Clamp one conductor; do not leave a current-output CT open-circuit around a live conductor"
+      ],
+      "id": "10112981598536",
+      "name": "CT Clamp SCT013 100A-50mA",
+      "sku": "SCT13-100A-50mA",
+      "page": "ct-clamp-sct013-100a-50ma",
+      "category": "Current sensors",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/ct-clamp-sct013-100a-50ma",
+      "weight": {
+        "value": 70,
+        "unit": "GRAMS"
+      },
+      "hs": "85049010",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/ct-clamp-sct013-100a-50ma.png"
+    },
+    {
+      "size": "Overall dimensions not recorded",
+      "boards": [],
+      "desc": "A pocket STEM electronics reference ruler with component-footprint references for workshop and project use.",
+      "spec": [
+        "Compact PCB-style reference ruler",
+        "SMT footprint size references",
+        "Keyring-style format"
+      ],
+      "id": "10112981631304",
+      "name": "STEM Engineers Ruler",
+      "sku": "DX-STEM-Ruler",
+      "page": "stem-engineers-ruler",
+      "category": "Workshop tools",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/stem-engineers-ruler",
+      "weight": {
+        "value": 6,
+        "unit": "GRAMS"
+      },
+      "hs": "8534009000",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/stem-engineers-ruler.png"
+    },
+    {
+      "size": "CR2032 cell format; holder dimensions not recorded",
+      "boards": [
+        "EPEM",
+        "IPEM PiHat",
+        "IPEM Plus",
+        "IPEM S3-AI",
+        "ESPKnack",
+        "ESPRanger",
+        "ICAN S3"
+      ],
+      "desc": "A switched CR2032 holder for backing up an appropriate RTC battery input, using the correct connector and polarity.",
+      "spec": [
+        "Holds one CR2032 coin cell",
+        "Inline on/off switch",
+        "Battery not included",
+        "For compatible RTC backup inputs, not a general board power input",
+        "Check that the board does not apply charging current to a non-rechargeable CR2032"
+      ],
+      "id": "10112981696840",
+      "name": "Battery CR2032 Holder with Switch (RTC)",
+      "sku": "RTCBatteryHolder",
+      "page": "battery-cr2032-holder-with-switch-rtc",
+      "category": "RTC and batteries",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/battery-cr2032-holder-with-switch-rtc",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8536901000",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/battery-cr2032-holder-with-switch-rtc.png"
+    },
+    {
+      "size": "Antenna approximately 50 mm; pigtail approximately 100 mm",
+      "boards": [
+        "ESPRanger",
+        "ESPKnack",
+        "ESPKite",
+        "IPEM Plus"
+      ],
+      "desc": "A compact 868 MHz monopole antenna supplied with an MHF1-to-SMA pigtail for matching sub-GHz radio connections.",
+      "spec": [
+        "868 MHz nominal operating band",
+        "SMA male antenna and MHF1-to-SMA female pigtail",
+        "Approximately 50 mm antenna and 100 mm pigtail",
+        "Use with a radio configured for the appropriate frequency band"
+      ],
+      "id": "10112981729608",
+      "name": "Antenna 868 MHz MHF1 Short 2.15 dBi",
+      "sku": "ANT-868 MHz-MHF1-Short",
+      "page": "antenna-868-mhz-mhf1-short-2-15-dbi",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-868-mhz-mhf1-short-2-15-dbi",
+      "weight": {
+        "value": 7,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-868-mhz-mhf1-short-2-15-dbi-3.png",
+          "caption": "868 MHz Antenna Plot"
+        }
+      ],
+      "image": "assets/products/antenna-868-mhz-mhf1-short-2-15-dbi.png"
+    },
+    {
+      "size": "Panel dimensions require matching-revision drawing",
+      "boards": [
+        "ESPKnack",
+        "IPEM NB-IoT",
+        "IPEM S3-AI"
+      ],
+      "desc": "A GR35 front-panel assembly combining controls, indicators and expansion connections for the matching DIN enclosure and supported board.",
+      "spec": [
+        "Matching GR35 front-panel format",
+        "Reset/user controls and status indicators",
+        "RGB LED and microSD holder",
+        "12-way expansion and 6-way SPI JST SH connections",
+        "I2C OLED connection and USB Type-C interface; functions depend on the connected board and firmware"
+      ],
+      "id": "10112982286664",
+      "name": "Display User Panel GR35 (DIN/ESPKnack/IPEM NB-IoT)",
+      "sku": "Display-User-Panel-VG35",
+      "page": "display-user-panel-gr35-din-espknack-ipem-nb-iot",
+      "category": "Displays and panels",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/display-user-panel-gr35-din-espknack-ipem-nb-iot",
+      "weight": {
+        "value": 25,
+        "unit": "GRAMS"
+      },
+      "hs": "8534009000",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/display-user-panel-gr35-din-espknack-ipem-nb-iot.png"
+    },
+    {
+      "size": "100 mm cable; 1.0 mm connector pitch",
+      "boards": [
+        "ESPKnack",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "ESPKite"
+      ],
+      "desc": "A 6-way JST SH cable loom with matching connectors at both ends for a documented pin-to-pin board connection.",
+      "spec": [
+        "6 conductors; JST SH 1.0 mm pitch",
+        "Approximately 100 mm cable per the current SKU family",
+        "Two plugs; pin-to-pin loom",
+        "Check pin numbering and polarity at both ends before applying power"
+      ],
+      "id": "10112982352200",
+      "name": "Loom JST SH 1mm 6 Way to 6 Way",
+      "sku": "Loom-6W-6W-JST-SH-1.0-100mm",
+      "page": "loom-jst-sh-1mm-6-way-to-6-way",
+      "category": "Cables and looms",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/loom-jst-sh-1mm-6-way-to-6-way",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8544499100",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/loom-jst-sh-1mm-6-way-to-6-way.png"
+    },
+    {
+      "size": "100 mm cable; 1.0 mm connector pitch",
+      "boards": [
+        "ESPKnack",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "ESPKite"
+      ],
+      "desc": "A 12-way JST SH cable loom with matching connectors at both ends for a documented pin-to-pin board connection.",
+      "spec": [
+        "12 conductors; JST SH 1.0 mm pitch",
+        "Approximately 100 mm cable per the current SKU family",
+        "Two plugs; pin-to-pin loom",
+        "Check pin numbering and polarity at both ends before applying power"
+      ],
+      "id": "10112982384968",
+      "name": "Loom JST SH 1mm 12 Way to 12 Way",
+      "sku": "Loom-12W-12W-JST-SH-1.0-100mm",
+      "page": "loom-jst-sh-1mm-12-way-to-12-way",
+      "category": "Cables and looms",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/loom-jst-sh-1mm-12-way-to-12-way",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8544499100",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/loom-jst-sh-1mm-12-way-to-12-way.png"
+    },
+    {
+      "size": "100 mm cable; 1.0 mm connector pitch",
+      "boards": [
+        "ESPKnack",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "ESPKite"
+      ],
+      "desc": "A 6-way JST SH cable loom with a tinned open end for a custom connection.",
+      "spec": [
+        "6 conductors; JST SH 1.0 mm pitch",
+        "Approximately 100 mm cable per the current SKU family",
+        "One plug and tinned leads",
+        "Check pin numbering and polarity at both ends before applying power"
+      ],
+      "id": "10112982450504",
+      "name": "Loom JST SH 1mm 6 Way Open",
+      "sku": "Loom-6W-Open-JST-SH-1.0-100mm",
+      "page": "loom-jst-sh-1mm-6-way-open",
+      "category": "Cables and looms",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/loom-jst-sh-1mm-6-way-open",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8544499100",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/loom-jst-sh-1mm-6-way-open.png"
+    },
+    {
+      "size": "90 × 84 × 57 mm",
+      "boards": [
+        "ESPKnack",
+        "IPEM NB-IoT",
+        "IPEM S3-AI"
+      ],
+      "desc": "A clip-together DIN enclosure with a clear front cover, matching the GR35 board and display-panel format.",
+      "spec": [
+        "VG-GR35; 90 × 84 × 57 mm",
+        "Integral rear DIN-rail mounting",
+        "Two rows of 15 terminal-wire apertures",
+        "Clear top and clip-together construction",
+        "Terminal blocks are supplied with the board, not the enclosure"
+      ],
+      "id": "10112982516040",
+      "name": "Enclosure DIN 2x15W White-Clear VG-GR35",
+      "sku": "Enclosure-DIN-VG35-Clear",
+      "page": "enclosure-din-2x15w-white-clear-vg-gr35",
+      "category": "Enclosures",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/enclosure-din-2x15w-white-clear-vg-gr35",
+      "weight": {
+        "value": 90,
+        "unit": "GRAMS"
+      },
+      "hs": "3923109090",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/enclosure-din-2x15w-white-clear-vg-gr35.png"
+    },
+    {
+      "size": "90 × 71 × 57 mm",
+      "boards": [
+        "IPEM Plus",
+        "IPEM SIX"
+      ],
+      "desc": "A clear-front DIN enclosure for the narrower GR34 format used by IPEM Plus and IPEM SIX assemblies.",
+      "spec": [
+        "VG-GR34; 90 × 71 × 57 mm",
+        "Integral rear DIN-rail mounting",
+        "Two rows of 12 terminal-wire apertures",
+        "Clear top and clip-together construction",
+        "Terminal blocks are not included"
+      ],
+      "id": "10112982843720",
+      "name": "Enclosure DIN 2x12W White-Clear VG-GR34",
+      "sku": "Enclosure-DIN-VG34-Clear",
+      "page": "enclosure-din-2x12w-white-clear-vg-gr34",
+      "category": "Enclosures",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/enclosure-din-2x12w-white-clear-vg-gr34",
+      "weight": {
+        "value": 90,
+        "unit": "GRAMS"
+      },
+      "hs": "3923109090",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/enclosure-din-2x12w-white-clear-vg-gr34.png"
+    },
+    {
+      "size": "82 × 54 × 32 mm",
+      "boards": [
+        "ESPKite"
+      ],
+      "desc": "A compact blue ABS DIN-rail enclosure for a suitable ESPKite assembly, with a clip-together case and mounting hardware.",
+      "spec": [
+        "VG-P41F; 82 × 54 × 32 mm per the source feature graphic",
+        "Integral rear DIN-rail clip",
+        "PCB mounts in the base",
+        "Screws included; terminal blocks not included"
+      ],
+      "id": "10112983040328",
+      "name": "Enclosure DIN ABS Blue VGP41F",
+      "sku": "Enclosure-DIN-VG-P41F-Blue",
+      "page": "enclosure-din-abs-blue-vgp41f",
+      "category": "Enclosures",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/enclosure-din-abs-blue-vgp41f",
+      "weight": {
+        "value": 90,
+        "unit": "GRAMS"
+      },
+      "hs": "3923109090",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/enclosure-din-abs-blue-vgp41f.png"
+    },
+    {
+      "size": "Approximately 1.4 m cable",
+      "boards": [
+        "WREN"
+      ],
+      "desc": "A six-core OKIN cable with male and female 5-pin DIN connections for the documented WREN recliner-controller wiring arrangement.",
+      "spec": [
+        "Genuine OKIN part 5.00.4V0.049.30 as listed",
+        "Five-pin DIN male and female ends; six conductors including the documented ground path",
+        "Approximately 1.4 m long",
+        "Use the WREN connection guide; connector appearance alone does not establish chair compatibility"
+      ],
+      "id": "10112983204168",
+      "name": "WREN Cable | DIN 5 Pin Power Recliner Chair | Six Wires | Moulded Cable",
+      "sku": "Cable-DIN5-OKIN-6Wire",
+      "page": "wren-cable-din-5-pin-power-recliner-chair-six-wires",
+      "category": "Cables and looms",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/wren-cable-din-5-pin-power-recliner-chair-six-wires",
+      "weight": {
+        "value": 108,
+        "unit": "GRAMS"
+      },
+      "hs": "8544499100",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/wren-cable-din-5-pin-power-recliner-chair-six-wires.png"
+    },
+    {
+      "size": "105 × 60 × 24 mm",
+      "boards": [
+        "WREN"
+      ],
+      "desc": "A compact ABS enclosure supplied with glands, clamps and screws for a suitable WREN controller installation.",
+      "spec": [
+        "BMC 70020-B2; 105 × 60 × 24 mm",
+        "IP65 enclosure rating as listed",
+        "Glands, clamps and screws included",
+        "Finished ingress protection depends on correct assembly and cable entries"
+      ],
+      "id": "10112983269704",
+      "name": "Enclosure ABS IP65 BMC 70020 with Glands",
+      "sku": "Enclosure-ABS-BMC70020B2",
+      "page": "enclosure-abs-ip65-bmc-70020-with-glands",
+      "category": "Enclosures",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/enclosure-abs-ip65-bmc-70020-with-glands",
+      "weight": {
+        "value": 65,
+        "unit": "GRAMS"
+      },
+      "hs": "3923109090",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/enclosure-abs-ip65-bmc-70020-with-glands.png"
+    },
+    {
+      "size": "85 × 58 × 33 mm outer; 77 × 52 × 30 mm inner",
+      "boards": [
+        "CWX",
+        "AQIX",
+        "AQIL"
+      ],
+      "desc": "A grey ABS project enclosure with a clear cover, suited to compatible sensor or display projects that need a visible front.",
+      "spec": [
+        "Outer 85 × 58 × 33 mm; inner 77 × 52 × 30 mm",
+        "Clear lid with seal and screws",
+        "IP65 rating as listed; cable entries must preserve the required protection",
+        "Check sensor ventilation requirements before sealing an air-quality assembly"
+      ],
+      "id": "10112983302472",
+      "name": "Enclosure ABS IP65 Waterproof Case Cover Box Clear Top",
+      "sku": "Enclosure-ABS-Waterproof-Grey-Clear",
+      "page": "enclosure-abs-ip65-waterproof-case-cover-box-clear-top",
+      "category": "Enclosures",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/enclosure-abs-ip65-waterproof-case-cover-box-clear-top",
+      "weight": {
+        "value": 65,
+        "unit": "GRAMS"
+      },
+      "hs": "3923109090",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/enclosure-abs-ip65-waterproof-case-cover-box-clear-top.png"
+    },
+    {
+      "size": "Panel dimensions require matching-revision drawing",
+      "boards": [
+        "IPEM Plus",
+        "IPEM SIX"
+      ],
+      "desc": "A GR34 front-panel assembly combining controls, indicators and expansion connections for the matching DIN enclosure and supported board.",
+      "spec": [
+        "Matching GR34 front-panel format",
+        "Reset/user controls and status indicators",
+        "RGB LED and microSD holder",
+        "12-way expansion and 6-way SPI JST SH connections",
+        "I2C OLED connection and USB Type-C interface; functions depend on the connected board and firmware"
+      ],
+      "review": "Shop description contains GR35 and panel-dimension wording also used by the GR35 listing. Confirm the GR34 mechanical drawing before relying on those dimensions.",
+      "id": "10112983368008",
+      "name": "Display User Panel GR34 (DIN/IPEM Plus/IPEM SIX)",
+      "sku": "Display-User-Panel-VG34",
+      "page": "display-user-panel-gr34-din-ipem-plus-ipem-six",
+      "category": "Displays and panels",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/display-user-panel-gr34-din-ipem-plus-ipem-six",
+      "weight": {
+        "value": 25,
+        "unit": "GRAMS"
+      },
+      "hs": "8534009000",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/display-user-panel-gr34-din-ipem-plus-ipem-six.png"
+    },
+    {
+      "size": "Confirm film dimensions; cable approximately 130 mm",
+      "boards": [
+        "EPEM",
+        "ESPRanger",
+        "ESPuno Pi Zero",
+        "ESPKnack"
+      ],
+      "desc": "An adhesive flexible printed-circuit antenna for installing a 2.4 GHz antenna inside a suitable non-metallic enclosure.",
+      "spec": [
+        "2400–2500 MHz listed band",
+        "MHF3 connector; approximately 130 mm coax",
+        "Flexible adhesive-backed element; NB3710 or similar supplied design",
+        "Confirm film dimensions: the shop copy currently has a unit discrepancy"
+      ],
+      "id": "10112983826760",
+      "name": "Antenna 2.4GHz MHF3 FPC Flexible for ESP32-C6 ESP32-C3",
+      "sku": "ANT-2.4GHz-MHF3-FPC3710",
+      "page": "antenna-2-4ghz-5ghz-dual-band-mhf3-fpc-flexible-for-esp32-c6-esp32-c3",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-2-4ghz-5ghz-dual-band-mhf3-fpc-flexible-for-esp32-c6-esp32-c3",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf3-fpc-flexible-for-esp32-c6-esp32-c3-1.png",
+          "caption": "Retained NB3710/MHF3 2.4 GHz FPC antenna matching trace from the accessory source folder."
+        }
+      ],
+      "image": "assets/products/antenna-2-4ghz-5ghz-dual-band-mhf3-fpc-flexible-for-esp32-c6-esp32-c3.png"
+    },
+    {
+      "size": "Confirm film dimensions; cable approximately 130 mm",
+      "boards": [
+        "IPEM Plus",
+        "IPEM SIX"
+      ],
+      "desc": "An adhesive flexible dual-band antenna for internal mounting with a compatible MHF1 radio connector.",
+      "spec": [
+        "2400–2500 MHz and 4800–5800 MHz listed bands",
+        "MHF1 connector; approximately 130 mm coax",
+        "Flexible adhesive-backed element; NB030B or similar design",
+        "Confirm film dimensions: the shop copy currently has a unit discrepancy"
+      ],
+      "id": "10112983859528",
+      "name": "Antenna 2.4GHz 5GHz Dual Band MHF1 FPC Flexible for ESP32-C5",
+      "sku": "ANT-2.4GHz-5GHz-MHF1-FPC030B",
+      "page": "antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-1.png",
+          "caption": "NB030B 2.4-5 Dual FPC Plot"
+        }
+      ],
+      "image": "assets/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5.png"
+    },
+    {
+      "size": "Approximately 195 mm straight / 170 mm angled",
+      "boards": [
+        "ESPRanger",
+        "ESPKnack",
+        "ESPKite",
+        "IPEM Plus"
+      ],
+      "desc": "A longer hinged SMA antenna for 868 MHz radio installations where an adjustable antenna position is useful.",
+      "spec": [
+        "868 MHz nominal band",
+        "SMA male connection; hinged construction",
+        "Approximately 195 mm straight or 170 mm angled",
+        "Catalogue gain claim 5 dBi; the matching plot does not independently validate radiated gain"
+      ],
+      "id": "10112984056136",
+      "name": "Antenna 868 MHz 5 dBi SMA Male Hinged",
+      "sku": "ANT-868 MHz-SMA-M-Hinged",
+      "page": "antenna-868-mhz-mhf1-hinged-5-dbi",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-868-mhz-mhf1-hinged-5-dbi",
+      "weight": {
+        "value": 20,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-868-mhz-mhf1-hinged-5-dbi-1.png",
+          "caption": "Antenna 868 MHz MHF1 Hinged 5 dBi Plot"
+        }
+      ],
+      "image": "assets/products/antenna-868-mhz-mhf1-hinged-5-dbi.png"
+    },
+    {
+      "size": "Antenna approximately 50 mm",
+      "boards": [
+        "ESPRanger",
+        "ESPKnack",
+        "ESPKite",
+        "IPEM Plus"
+      ],
+      "desc": "A short SMA male antenna for 868 MHz radio installations with a matching antenna feed or pigtail.",
+      "spec": [
+        "868 MHz nominal band",
+        "SMA male connector",
+        "Approximately 50 mm antenna",
+        "Antenna only; select a matching board pigtail separately"
+      ],
+      "id": "10145820213576",
+      "name": "Antenna 868 MHz SMA Male Short 2.15 dBi",
+      "sku": "ANT-868 MHz-SMA-Male",
+      "page": "antenna-868-mhz-sma-female-short-2-15-dbi",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-868-mhz-sma-female-short-2-15-dbi",
+      "weight": {
+        "value": 6,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-868-mhz-sma-female-short-2-15-dbi-1.png",
+          "caption": "868 MHz Antenna Plot"
+        }
+      ],
+      "image": "assets/products/antenna-868-mhz-sma-female-short-2-15-dbi.png"
+    },
+    {
+      "size": "35.5 × 86 × 68 mm",
+      "boards": [
+        "IPEM",
+        "IPEM PiHat",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "EPEM"
+      ],
+      "desc": "A FuseBox ABTR DIN transformer with selectable low-voltage AC taps for a compatible mains-sensing circuit.",
+      "spec": [
+        "220–250 V AC listed input; 8 W maximum listed rating",
+        "Nominal 8 V / 1 A, 12 V / 0.67 A and 24 V / 0.33 A taps",
+        "35.5 × 86 × 68 mm; cable capacity up to 4 mm² listed",
+        "Recorded 8 V and 12 V taps: 5.16% and 5.38% estimated sensing-path THD",
+        "The tested 24 V tap is excluded from the IPEM S3-AI sensing-input connection"
+      ],
+      "id": "10180761846088",
+      "name": "Mains DIN Transformer AC 240V/8-12-24V 8W",
+      "sku": "Mains-DIN-Transformer-ABTR",
+      "page": "mains-din-transformer-ac-240v-8-12-24v-8w",
+      "category": "Transformers",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/mains-din-transformer-ac-240v-8-12-24v-8w",
+      "weight": {
+        "value": 380,
+        "unit": "GRAMS"
+      },
+      "hs": "8504901300",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/FUSEBOX_ABTR_both_taps_comparison.png",
+          "caption": "Recorded FuseBox ABTR nominal 8 V and 12 V tap comparisons; estimated THD 5.16% and 5.38%, respectively."
+        }
+      ],
+      "image": "assets/products/mains-din-transformer-ac-240v-8-12-24v-8w.png"
+    },
+    {
+      "size": "100 mm cable; 1.0 mm connector pitch",
+      "boards": [
+        "ESPKnack",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "ESPKite"
+      ],
+      "desc": "A 12-way JST SH cable loom with a tinned open end for a custom connection.",
+      "spec": [
+        "12 conductors; JST SH 1.0 mm pitch",
+        "Approximately 100 mm cable per the current SKU family",
+        "One plug and tinned leads",
+        "Check pin numbering and polarity at both ends before applying power"
+      ],
+      "review": "The shop currently repeats the 6-way open-loom SKU on this 12-way product. Confirm the order by product title until that SKU is corrected.",
+      "id": "10197132607816",
+      "name": "Loom JST SH 1mm 12 Way Open",
+      "sku": "Loom-6W-Open-JST-SH-1.0-100mm",
+      "page": "loom-jst-sh-1mm-12-way-open",
+      "category": "Cables and looms",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/loom-jst-sh-1mm-12-way-open",
+      "weight": {
+        "value": 1,
+        "unit": "GRAMS"
+      },
+      "hs": "8544499100",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/loom-jst-sh-1mm-12-way-open.png"
+    },
+    {
+      "size": "Approximately 50 mm antenna",
+      "boards": [
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "IPEM Plus",
+        "IPEM SIX"
+      ],
+      "desc": "A compact SMA male dual-band antenna for a matching external Wi-Fi antenna feed or bulkhead pigtail.",
+      "spec": [
+        "2.4 GHz and 5 GHz nominal bands",
+        "SMA male connector",
+        "Approximately 50 mm stubby form",
+        "A dual-band antenna does not add 5 GHz support to a 2.4 GHz-only radio"
+      ],
+      "id": "10338737979720",
+      "name": "Antenna 2.4GHz 5GHz Stubby Dual Band SMA Male",
+      "sku": "ANT-2.4GHz-5GHz-SMA-Stubby",
+      "page": "antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy",
+      "weight": {
+        "value": 7,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy-1.png",
+          "caption": "Recorded analyser VSWR sweep for the 2.4/5 GHz SMA antenna. Marker M1: 2.442 GHz, VSWR 2.21; M3: 4.955 GHz, 2.19; M4: 5.5 GHz, 2.11. Matching measurement only, not a radiated-gain test."
+        }
+      ],
+      "image": "assets/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy.png"
+    },
+    {
+      "size": "Approximately 50 mm antenna",
+      "boards": [
+        "ESPKite"
+      ],
+      "desc": "A compact white SMA male antenna for a matching 433 MHz radio variant, including the corresponding ESPKite option.",
+      "spec": [
+        "433 MHz nominal operating band",
+        "SMA male connector",
+        "Approximately 50 mm stubby form",
+        "Match the radio hardware and configured operating band"
+      ],
+      "id": "10338955919688",
+      "name": "Antenna 433 MHz Stubby SMA Male",
+      "sku": "ANT-433MHz-Stubby-White",
+      "page": "antenna-433-mhz-stubby-sma-male",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-433-mhz-stubby-sma-male",
+      "weight": {
+        "value": 7,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [
+        {
+          "image": "assets/performance/antenna-433-mhz-stubby-sma-male-1.png",
+          "caption": "Recorded 433 MHz SMA antenna VSWR sweep; marker at 433 MHz reads 1.97. This is the retained sample/fixture result."
+        }
+      ],
+      "image": "assets/products/antenna-433-mhz-stubby-sma-male.png"
+    },
+    {
+      "size": "3 m cable; antenna-base dimensions not recorded",
+      "boards": [
+        "ESPRanger",
+        "IPEM NB-IoT"
+      ],
+      "desc": "A magnetic-base active GNSS antenna with a long coaxial cable for moving the receiving element to a suitable position.",
+      "spec": [
+        "1575.42 MHz listed design frequency",
+        "SMA male connector and 3 m RG174 coax",
+        "Magnetic mounting base",
+        "3–5 V coax bias; approximately 10 mA listed preamplifier consumption",
+        "Catalogue gain includes active electronics; no antenna radiation-pattern test is recorded"
+      ],
+      "id": "10339067560264",
+      "name": "Antenna GNSS GPS High Gain 28dBi Magnetic 3M SMA Male Navigation Car Robot Boat",
+      "sku": "ANT-GNSS-Magnetic-3M",
+      "page": "antenna-gnss-gps-high-gain-28dbi-magnetic",
+      "category": "Antennas",
+      "status": "ACTIVE",
+      "shop": "https://ditronix.net/products/antenna-gnss-gps-high-gain-28dbi-magnetic",
+      "weight": {
+        "value": 55,
+        "unit": "GRAMS"
+      },
+      "hs": "8529109500",
+      "origin": "GB",
+      "plots": [],
+      "image": "assets/products/antenna-gnss-gps-high-gain-28dbi-magnetic.png"
+    },
+    {
+      "size": "58 × 47 × 33 mm",
+      "boards": [
+        "IPEM",
+        "IPEM PiHat",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "EPEM"
+      ],
+      "desc": "A compact encapsulated PMA transformer for a compatible AC voltage-sensing circuit, with the lowest recorded THD estimate in the current transformer comparison.",
+      "spec": [
+        "240 V AC primary; nominal 12 V AC secondary; 3 VA",
+        "50/60 Hz rated family; this bench capture uses 50 Hz",
+        "58 × 47 × 33 mm; approximately 200 g",
+        "Resin encapsulated; chassis mounting; IP20 listed",
+        "Recorded secondary 14.03 V at DMM 243.32 V; estimated sensing-path THD 3.76%"
+      ],
+      "id": "11020464619848",
+      "name": "Mains Transformer AC 240V/12V 3VA TRA12UNI00",
+      "sku": "Mains-Transformer-TRA12UNI00",
+      "page": "mains-transformer-ac-240v-12v-3va-tra12uni00",
+      "category": "Transformers",
+      "status": "DRAFT",
+      "shop": "",
+      "weight": {
+        "value": 200,
+        "unit": "GRAMS"
+      },
+      "hs": "8504901300",
+      "origin": "IT",
+      "plots": [
+        {
+          "image": "assets/performance/PMA_TRA12UNI00_comparison.png",
+          "caption": "PMA versus the DAT01A baseline: recorded voltage waveform and harmonic estimates. PMA V1 estimate 3.76%, at 243.32 V primary / 14.03 V secondary, 50 Hz."
+        }
+      ],
+      "image": "assets/products/mains-transformer-ac-240v-12v-3va-tra12uni00.png"
+    },
+    {
+      "size": "58 × 47 × 33 mm",
+      "boards": [
+        "IPEM",
+        "IPEM PiHat",
+        "IPEM Plus",
+        "IPEM SIX",
+        "IPEM S3-AI",
+        "IPEM NB-IoT",
+        "EPEM"
+      ],
+      "desc": "The 110 V primary reference model in the PMA transformer family. This version remains a draft listing and has not been bench-tested in the comparison series.",
+      "spec": [
+        "110 V AC primary; 3 VA; 50/60 Hz listed family",
+        "Catalogue secondary 12 V nominal; photographed label states 11.2 V",
+        "58 × 47 × 33 mm; approximately 200 g",
+        "Chassis mounting; IP20 listed",
+        "Output specification and bench performance await confirmation"
+      ],
+      "id": "11020500730184",
+      "name": "Mains Transformer AC 110V/12V 3VA TRA12UNI11",
+      "sku": "Mains-Transformer-TRA12UNI11",
+      "page": "mains-transformer-ac-110v-12v-3va-tra12uni11",
+      "category": "Transformers",
+      "status": "DRAFT",
+      "shop": "",
+      "weight": {
+        "value": 200,
+        "unit": "GRAMS"
+      },
+      "hs": "8504901300",
+      "origin": "IT",
+      "plots": [],
+      "image": "assets/products/mains-transformer-ac-110v-12v-3va-tra12uni11.png"
+    },
+    {
+      "id": "reference-ds18b20",
+      "name": "DS18B20 external temperature probe",
+      "sku": "Not assigned in the current shop catalogue",
+      "page": "ds18b20-external-temperature-probe",
+      "category": "Temperature sensors",
+      "status": "REFERENCE",
+      "shop": "",
+      "weight": null,
+      "hs": null,
+      "origin": null,
+      "size": "Probe and cable dimensions not recorded",
+      "boards": [
+        "IPEM S3-AI",
+        "CWX",
+        "AQIX",
+        "AQIL"
+      ],
+      "desc": "A stainless-cased digital temperature probe for a compatible 1-Wire interface. More than one sensor can share the bus when each device is identified and the wiring is appropriate.",
+      "spec": [
+        "DS18B20 identified in the retained product graphic",
+        "1-Wire digital data interface; each device has a unique address",
+        "Use a suitable pull-up and the documented board supply voltage",
+        "Confirm the sensor identity and lead functions before connection; cable colours alone are not sufficient"
+      ],
+      "plots": [],
+      "image": "assets/products/ds18b20-external-temperature-probe.png",
+      "review": "The source filename says DS18S20 but the graphic identifies DS18B20 and labels data as SDA. Treat that as 1-Wire data, not I2C; no shop SKU, price, commodity code or product-specific calibration is available."
+    }
+  ],
+  "board_repositories": {
+    "IPEM S3-AI": "https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor",
+    "IPEM SIX": "https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor",
+    "IPEM Plus": "https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor",
+    "IPEM NB-IoT": "https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor",
+    "IPEM PiHat": "https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor",
+    "IPEM": "https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor",
+    "EPEM": "https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor",
+    "ESPKnack": "https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN",
+    "ESPKite": "https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay",
+    "ESPRanger": "https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V",
+    "ESPuno Pi Zero": "https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V",
+    "WREN": "https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation",
+    "AQIX": "https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station",
+    "AQIL": "https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station",
+    "CWX": "https://github.com/DitroniX/CWX-Compact-Weather-Station",
+    "ICAN S3": "https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking"
+  }
+}

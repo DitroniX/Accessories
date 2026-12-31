@@ -1,0 +1,366 @@
+[
+  {
+    "path": "assets/products/antenna-2-4ghz-mhf1.png",
+    "bytes": 60144,
+    "sha256": "7416a30de74e08e79f595077ac3ff213c62d8b750664fa5eeb93b57cce623a9c",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-mhf1-2301526.png?v=1782753738",
+    "caption": "2.4 GHz Foldable Antenna MHF1-SMA-F Pigtail Cable"
+  },
+  {
+    "path": "assets/performance/antenna-2-4ghz-mhf1-1.png",
+    "bytes": 14552,
+    "sha256": "a5cf7e35f58f5a798457532a4435b7b0f620fd75297a7ccfe34ba989f99decc4",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-mhf1-8062759.png?v=1782753737",
+    "caption": "2.4 GHz Foldable Antenna – SWR Plot"
+  },
+  {
+    "path": "assets/performance/antenna-2-4ghz-mhf1-2.png",
+    "bytes": 13824,
+    "sha256": "06608cbce273fd31eb086e2dbe25bfef0d599ed15cdacfb2757e76d1181a78da",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-mhf1-7200481.png?v=1782753736",
+    "caption": "2.4 GHz Foldable Antenna – SWR Plot Wide"
+  },
+  {
+    "path": "assets/products/antenna-2-4ghz-mhf3.png",
+    "bytes": 64464,
+    "sha256": "7c2bd156f13ca1d49b03a7e8a436fca90716a850c6f8fba3377e652fc5c1d046",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-mhf3-7780614.png?v=1782753792",
+    "caption": "2.4 GHz Foldable Antenna MHF3-SMA-F Pigtail Cable"
+  },
+  {
+    "path": "assets/performance/antenna-2-4ghz-mhf3-1.png",
+    "bytes": 14552,
+    "sha256": "a5cf7e35f58f5a798457532a4435b7b0f620fd75297a7ccfe34ba989f99decc4",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-mhf3-6511744.png?v=1782753794",
+    "caption": "2.4 GHz Foldable Antenna – SWR Plot"
+  },
+  {
+    "path": "assets/performance/antenna-2-4ghz-mhf3-2.png",
+    "bytes": 13824,
+    "sha256": "06608cbce273fd31eb086e2dbe25bfef0d599ed15cdacfb2757e76d1181a78da",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-mhf3-4241918.png?v=1782753793",
+    "caption": "2.4 GHz Foldable Antenna – SWR Plot Wide"
+  },
+  {
+    "path": "assets/products/antenna-2-4ghz-mhf4.png",
+    "bytes": 60729,
+    "sha256": "4b377c226c715da754221d7284b56a7a6d91d9b418d6fb85459670b2280daa89",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-mhf4-6525256.png?v=1782753743",
+    "caption": "2.4 GHz Foldable Antenna MHF4-SMA-F Pigtail Cable"
+  },
+  {
+    "path": "assets/performance/antenna-2-4ghz-mhf4-1.png",
+    "bytes": 14552,
+    "sha256": "a5cf7e35f58f5a798457532a4435b7b0f620fd75297a7ccfe34ba989f99decc4",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-mhf4-6872402.png?v=1782753742",
+    "caption": "2.4 GHz Foldable Antenna – SWR Plot"
+  },
+  {
+    "path": "assets/products/oled-display-0-96.png",
+    "bytes": 90636,
+    "sha256": "9c364dfa1d59f644d23347c6b18f7649cd9bd88a26de79054d56a6ba741eb3b0",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/oled-display-096-4224008.png?v=1782753803",
+    "caption": "OLED 0.96 128×64 – Features"
+  },
+  {
+    "path": "assets/products/mains-transformer-ac-240v-8-12v-dat01a.png",
+    "bytes": 81798,
+    "sha256": "02d22855b80767b05c9d3abf73d44da3e57f114252de45311355e493eb5294dc",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/mains-transformer-ac-240v8-12v-dat01a-1759067.png?v=1782753799",
+    "caption": "Mains 12V Transformer – Features"
+  },
+  {
+    "path": "assets/products/antenna-gnss-gps-compact-patch-active.png",
+    "bytes": 82218,
+    "sha256": "400ee19b6a9c29627bf0546eb1655bf798f7d20a502ecad38c2255024e9cdbf6",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-gnss-gps-compact-patch-active-4068467.png?v=1782753741",
+    "caption": "GNSS Antenna Small 6x6x16"
+  },
+  {
+    "path": "assets/products/antenna-gnss-gps-square-patch-active.png",
+    "bytes": 75076,
+    "sha256": "a651dd9034919d9e7698ec7aa893393ac2147fc7096d14ec12d2b09700527e28",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-gnss-gps-square-patch-active-3188753.png?v=1782753796",
+    "caption": "GNSS Antenna Square 25×25"
+  },
+  {
+    "path": "assets/products/antenna-pigtail-coax-cable-ipex-mhf1-to-sma-f.png",
+    "bytes": 63800,
+    "sha256": "ce40d80947666df50ddbd08966dac49ca596efbef918d107a2240afbe38b0162",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-pigtail-coax-cable-ipex-mhf1-to-sma-f-4606688.png?v=1782753795",
+    "caption": "Antenna Pigtail U.FL MHF1 to SMA F"
+  },
+  {
+    "path": "assets/products/antenna-pigtail-coax-cable-ipex-mhf3-to-sma-f.png",
+    "bytes": 63319,
+    "sha256": "b4241c9d9e0291d753c8bcc21f1ce02935490d52dec3ed25733d8f5f7ca1f81a",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-pigtail-coax-cable-ipex-mhf3-to-sma-f-5973095.png?v=1782753792",
+    "caption": "Antenna Pigtail U.FL MHF3 to SMA F"
+  },
+  {
+    "path": "assets/products/antenna-pigtail-coax-cable-ipex-mhf4-to-sma-f.png",
+    "bytes": 62217,
+    "sha256": "54feee1ff60a328fd3236bc9af7b4435cdfe54e9bad9e1a5712ee03686e3c400",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-pigtail-coax-cable-ipex-mhf4-to-sma-f-7520321.png?v=1782753733",
+    "caption": "Antenna-Pigtail-U.FL-MHF4-to-SMA-F"
+  },
+  {
+    "path": "assets/products/ct-clamp-sct013-100a-50ma.png",
+    "bytes": 86748,
+    "sha256": "6d3208aab14c9fc5660e722016c686c0914d31b0c2f5c5ca17ba55ede03dabb5",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/ct-clamp-sct013-100a-50ma-8944082.png?v=1782753793",
+    "caption": "CT Clamp YHDC SCT013 100A-50mA"
+  },
+  {
+    "path": "assets/products/stem-engineers-ruler.png",
+    "bytes": 840151,
+    "sha256": "14c59a0bd1c4ce8ed2a6d7dced084f9c0f7b4fda16d4cbc800dee1b9a202fdd8",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/stem-engineers-ruler-2712116.png?v=1782753746",
+    "caption": "ditronix.net STEM Ruler"
+  },
+  {
+    "path": "assets/products/battery-cr2032-holder-with-switch-rtc.png",
+    "bytes": 64052,
+    "sha256": "d28e131a38149aa2d6346d3e39a44ac35c337a4ed0eb6323d022a5335f5c448f",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/battery-cr2032-holder-with-switch-rtc-8076432.png?v=1782753793",
+    "caption": "RTC Battery – Features"
+  },
+  {
+    "path": "assets/products/antenna-868-mhz-mhf1-short-2-15-dbi.png",
+    "bytes": 64693,
+    "sha256": "b3651acb6a31221958f2d3ab7953e68109ff1ccb4358efab262fa38599ddf76a",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-868-mhz-mhf1-short-215-dbi-8016861.png?v=1782753753",
+    "caption": "868 MHz Antenna MHF1-SMA-F Pigtail Cable"
+  },
+  {
+    "path": "assets/performance/antenna-868-mhz-mhf1-short-2-15-dbi-3.png",
+    "bytes": 15083,
+    "sha256": "9acd4a21013b81546e956c30616be6c9e0b1de8968476efcfcffa09d34bb08fd",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-868-mhz-mhf1-short-215-dbi-3754870.png?v=1782753754",
+    "caption": "868 MHz Antenna Plot"
+  },
+  {
+    "path": "assets/products/display-user-panel-gr35-din-espknack-ipem-nb-iot.png",
+    "bytes": 1410244,
+    "sha256": "cd5f151495262da23e5b56b76cfb7bf07ac8e5dec6a8a7c81b83dafcbdc5a0e1",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/display-user-panel-gr35-dinespknackipem-nb-iot-1867325.png?v=1782753750",
+    "caption": "Display-User-Panel-GR35-Product-Features"
+  },
+  {
+    "path": "assets/products/loom-jst-sh-1mm-6-way-to-6-way.png",
+    "bytes": 363336,
+    "sha256": "b0c2f8c15eb09b9a00d90955b570ca90ab7ea5086b0bf05cd9e92f7bc2329e15",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/loom-jst-sh-1mm-6-way-to-6-way-6794466.png?v=1782753749",
+    "caption": "JST SH 1mm 6W-6W Loom – Features"
+  },
+  {
+    "path": "assets/products/loom-jst-sh-1mm-12-way-to-12-way.png",
+    "bytes": 374886,
+    "sha256": "61417013f4e86232acf3a0335e3a8d7fa980ba20f8e2ca257770397ad22996d6",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/loom-jst-sh-1mm-12-way-to-12-way-1176778.png?v=1782753796",
+    "caption": "JST SH 1mm 12W-12W Loom – Features"
+  },
+  {
+    "path": "assets/products/loom-jst-sh-1mm-6-way-open.png",
+    "bytes": 1035416,
+    "sha256": "de8cef467e0b7f9a7474a3c1ade55f40bcc11211bff323cdcb44349fce0a6ad2",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/loom-jst-sh-1mm-6-way-open-5316464.png?v=1782753734",
+    "caption": "JST SH 1mm 6W-Open Loom – Features"
+  },
+  {
+    "path": "assets/products/enclosure-din-2x15w-white-clear-vg-gr35.png",
+    "bytes": 1071284,
+    "sha256": "fbea326f5c90b4223e8428395af55205ebac258ff3bbfad031220978a6f563b3",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/enclosure-din-2x15w-white-clear-vg-gr35-3119232.png?v=1782753801",
+    "caption": "DIN VG-GR35 Enclosure – Features"
+  },
+  {
+    "path": "assets/products/enclosure-din-2x12w-white-clear-vg-gr34.png",
+    "bytes": 937049,
+    "sha256": "ab8735b4e766ce12c44103e9db1e4d08576d4186f7399aeb1ae57159be7d2e16",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/enclosure-din-2x12w-white-clear-vg-gr34-1806854.png?v=1782753760",
+    "caption": "DIN VG-GR34 Enclosure – Features"
+  },
+  {
+    "path": "assets/products/enclosure-din-abs-blue-vgp41f.png",
+    "bytes": 1124616,
+    "sha256": "e855e1daa3311b71a747e4593cb480493a2fb546681d2fb99e920c9e354d79c0",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/enclosure-din-abs-blue-vgp41f-7842271.png?v=1782753803",
+    "caption": "ABS DIN Enclosure VG-P41 – Features"
+  },
+  {
+    "path": "assets/products/wren-cable-din-5-pin-power-recliner-chair-six-wires.png",
+    "bytes": 983441,
+    "sha256": "954cb9bcae97f5593ec560a83c95b663a6ed5f911ec821fa1a3062e4554cefa5",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/wren-cable-din-5-pin-power-recliner-chair-six-wires-9870215.png?v=1782753798",
+    "caption": "5 DIN Cable Six Wires – Features"
+  },
+  {
+    "path": "assets/products/enclosure-abs-ip65-bmc-70020-with-glands.png",
+    "bytes": 790100,
+    "sha256": "fa91917bc73c2ebf0ef31bb038c0e998de23f303b1ffbc199f4a6c8ab350be7b",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/enclosure-abs-ip65-bmc-70020-with-glands-5451226.png?v=1782753800",
+    "caption": "BMC 70020-B2 Enclosure – Inside"
+  },
+  {
+    "path": "assets/products/enclosure-abs-ip65-waterproof-case-cover-box-clear-top.png",
+    "bytes": 1038643,
+    "sha256": "4245e291fdcd2e03f8ac4e8975c2a92b423440abf9fc44256767deb5e5d0a34a",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/enclosure-abs-ip65-waterproof-case-cover-box-clear-top-4473635.png?v=1782753738",
+    "caption": "Clear 85-58-33 Enclosure – Features"
+  },
+  {
+    "path": "assets/products/display-user-panel-gr34-din-ipem-plus-ipem-six.png",
+    "bytes": 764446,
+    "sha256": "66c3aba87b83928c88b81f2007e808abae4b5c4812523f83702bc999a116a675",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/display-user-panel-gr34-dinipem-plusipem-six-6299281.png?v=1782753813",
+    "caption": "Display User Panel GR34 – Product Features"
+  },
+  {
+    "path": "assets/products/antenna-2-4ghz-5ghz-dual-band-mhf3-fpc-flexible-for-esp32-c6-esp32-c3.png",
+    "bytes": 344793,
+    "sha256": "fd022bb32953f57825401845d61c4cb86799d7b98085c545a6bb3ece36f708b4",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-5ghz-dual-band-mhf3-fpc-flexible-for-esp32-c6-esp32-c3-3460681.png?v=1782753798",
+    "caption": "2.4 GHz FPC Antenna MHF3 Pigtail"
+  },
+  {
+    "path": "assets/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5.png",
+    "bytes": 433880,
+    "sha256": "60a93c3794e393372236f8b9072d3142c20c32ae3eda2ccfc0e6119420706b7f",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-1787008.png?v=1782753740",
+    "caption": "2.4GHz 5GHz FPC Antenna MHF1 Pigtail"
+  },
+  {
+    "path": "assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-1.png",
+    "bytes": 14712,
+    "sha256": "b04a9ff4a8c582dd0644bbecbfc6d2838825219def63c30140992ce7c090464b",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-2043703.png?v=1782753738",
+    "caption": "NB030B 2.4-5 Dual FPC Plot"
+  },
+  {
+    "path": "assets/products/antenna-868-mhz-mhf1-hinged-5-dbi.png",
+    "bytes": 333385,
+    "sha256": "bd039b20600289cc58e09b0d81a907cbc9e04ee0538875bab6365490178b2041",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-868-mhz-5-dbi-sma-male-hinged-5224105.png?v=1783500019",
+    "caption": "Antenna 868 MHz 5 dBi SMA Male Hinged"
+  },
+  {
+    "path": "assets/performance/antenna-868-mhz-mhf1-hinged-5-dbi-1.png",
+    "bytes": 15206,
+    "sha256": "ffe6dbfcf9f58b05c82f74408f22ce3b5375261412dd371cafa44e04a7b3a273",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-868-mhz-mhf1-hinged-5-dbi-4934559.png?v=1782753801",
+    "caption": "Antenna 868 MHz MHF1 Hinged 5 dBi Plot"
+  },
+  {
+    "path": "assets/products/antenna-868-mhz-sma-female-short-2-15-dbi.png",
+    "bytes": 377848,
+    "sha256": "712bf48d626ea1dfb3f746cec8192b3bc9d8a2d85760c0f66a79718c3c00a121",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-868-mhz-sma-male-short-215-dbi-2278193.png?v=1784080037",
+    "caption": "Antenna 868 MHz SMA Male Short 2.15 dBi"
+  },
+  {
+    "path": "assets/performance/antenna-868-mhz-sma-female-short-2-15-dbi-1.png",
+    "bytes": 15083,
+    "sha256": "9acd4a21013b81546e956c30616be6c9e0b1de8968476efcfcffa09d34bb08fd",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-868-mhz-mhf1-short-215-dbi-3754870.png?v=1782753754",
+    "caption": "868 MHz Antenna Plot"
+  },
+  {
+    "path": "assets/products/mains-din-transformer-ac-240v-8-12-24v-8w.png",
+    "bytes": 642375,
+    "sha256": "9f40457b2a0421aec6e7567cf0410307f8f2437dafe63b0dba90bbf4a952d01e",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/mains-din-transformer-ac-240v8-12-24v-8w-3031738.png?v=1785737231",
+    "caption": "Mains DIN Transformer AC 240V/8-12-24V 8W"
+  },
+  {
+    "path": "assets/products/loom-jst-sh-1mm-12-way-open.png",
+    "bytes": 356276,
+    "sha256": "0509db3173042181a0ef434ad2c7c61dc77cea9f57611d1af07b7f4eb1a883f0",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/loom-jst-sh-1mm-12-way-open-2681231.png?v=1786648691",
+    "caption": "Loom JST SH 1mm 12 Way Open"
+  },
+  {
+    "path": "assets/products/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy.png",
+    "bytes": 385888,
+    "sha256": "dad97b5f833b5931cca8945dd244c212e063b0fc250406b7f7c4160468ae0675",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-24ghz-5ghz-stubby-dual-band-sma-male-7404972.png?v=1791868877",
+    "caption": "Antenna 2.4GHz 5GHz Stubby Dual Band SMA Male"
+  },
+  {
+    "path": "assets/products/antenna-433-mhz-stubby-sma-male.png",
+    "bytes": 524113,
+    "sha256": "1d204f15bcf24e1ab56706b983d07bf0dd0a7cf31b699c6c918c37dad49508be",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-433-mhz-stubby-sma-male-6652422.png?v=1791868886",
+    "caption": "Antenna 433 MHz Stubby SMA Male"
+  },
+  {
+    "path": "assets/products/antenna-gnss-gps-high-gain-28dbi-magnetic.png",
+    "bytes": 54316,
+    "sha256": "e4ec695550ed8ceaf933bbfce67293b6ae6cb9a5f170c0049686756964b3fdb1",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/antenna-gnss-gps-high-gain-28dbi-magnetic-3m-sma-male-navigation-car-robot-boat-6784832.png?v=1791868891",
+    "caption": "Antenna GNSS GPS High Gain 28dBi Magnetic 3M SMA Male Navigation Car Robot Boat"
+  },
+  {
+    "path": "assets/products/mains-transformer-ac-240v-12v-3va-tra12uni00.png",
+    "bytes": 1208123,
+    "sha256": "c0ea4295f7fbcea3b05bcf74cd282c20c7f1f0727c82ec6b592780a17dbd4bcd",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/PMA-TRA12UNI00-240V-12V-Features-v2.png?v=1798661343",
+    "caption": "PMA TRA12UNI00 240 V to nominal 12 V AC, 3 VA transformer features, including 3.76 percent measured sensing-path THD at 50 Hz."
+  },
+  {
+    "path": "assets/products/mains-transformer-ac-110v-12v-3va-tra12uni11.png",
+    "bytes": 1622401,
+    "sha256": "30401c3fee9176569a799ecd7cc78829f442ac3816cf71817742d51e6287c70d",
+    "source": "https://cdn.shopify.com/s/files/1/0972/8507/9368/files/PMA-TRA12UNI11-110V-12V-Features-v2.png?v=1798661343",
+    "caption": "PMA TRA12UNI11 110 V transformer features. Catalogue output 12 V nominal; photographed label states 11.2 V. THD untested."
+  },
+  {
+    "path": "assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf1-fpc-flexible-for-esp32-c5-copy-1.png",
+    "bytes": 33655,
+    "sha256": "b5364115f8c2fa4c0084407e9f2d24b00c7494974c2ce07e289163efa2b1981d",
+    "source": "Measurement0410.png",
+    "caption": "Recorded analyser VSWR sweep for the 2.4/5 GHz SMA antenna. Marker M1: 2.442 GHz, VSWR 2.21; M3: 4.955 GHz, 2.19; M4: 5.5 GHz, 2.11. Matching measurement only, not a radiated-gain test."
+  },
+  {
+    "path": "assets/performance/antenna-433-mhz-stubby-sma-male-1.png",
+    "bytes": 29269,
+    "sha256": "f89f8bc73d6bc03af066d47b61583524eed575a83e2903433cbf2b5830714e85",
+    "source": "Measurement0411.png",
+    "caption": "Recorded 433 MHz SMA antenna VSWR sweep; marker at 433 MHz reads 1.97. This is the retained sample/fixture result."
+  },
+  {
+    "path": "assets/performance/antenna-2-4ghz-5ghz-dual-band-mhf3-fpc-flexible-for-esp32-c6-esp32-c3-1.png",
+    "bytes": 33559,
+    "sha256": "20faa0dd1281311b15f3b8c010e4fa059f8e85b554d97a9263da90f3c0a6a99f",
+    "source": "2.4 GHz FPC Antenna MHF3 Pigtail SWR Plot.png",
+    "caption": "Retained NB3710/MHF3 2.4 GHz FPC antenna matching trace from the accessory source folder."
+  },
+  {
+    "path": "assets/performance/PMA_TRA12UNI00_comparison.png",
+    "bytes": 218792,
+    "sha256": "62e66b17649c019194a5c49abb09c007a15ec16841e96eab60e1b6416a26b68a",
+    "source": "PMA_TRA12UNI00_comparison.png",
+    "caption": "PMA versus the DAT01A baseline: recorded voltage waveform and harmonic estimates. PMA V1 estimate 3.76%, at 243.32 V primary / 14.03 V secondary, 50 Hz."
+  },
+  {
+    "path": "assets/performance/DAT01A_CAL_comparison.png",
+    "bytes": 215468,
+    "sha256": "b3151a4d5f8882e4fe4424c7289c0165ee718f5e7f848e3de82341e147ad33aa",
+    "source": "DAT01A_CAL_comparison.png",
+    "caption": "Recorded DAT01A waveform and harmonic comparisons; the calibrated 12 V-tap baseline has an estimated 4.96% sensing-path THD."
+  },
+  {
+    "path": "assets/performance/FUSEBOX_ABTR_both_taps_comparison.png",
+    "bytes": 228193,
+    "sha256": "a2c6212335a8a1da60abd6085fdddc2c6e276c30d12c9eb580bcc9ab176b6a80",
+    "source": "FUSEBOX_ABTR_both_taps_comparison.png",
+    "caption": "Recorded FuseBox ABTR nominal 8 V and 12 V tap comparisons; estimated THD 5.16% and 5.38%, respectively."
+  },
+  {
+    "path": "assets/products/ds18b20-external-temperature-probe.png",
+    "bytes": 277412,
+    "sha256": "d31840240f5c77912bdd72bad2e39e3a8fe538384c70c37f71cbef0b957418a7",
+    "source": "DS18S20 External Temperature Probe with Cable.PNG",
+    "caption": "Original DS18B20 source graphic; filename says DS18S20. Its DATA=SDA annotation is legacy wording: the sensor uses 1-Wire, not I2C."
+  }
+]
